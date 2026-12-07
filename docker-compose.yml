@@ -1,6 +1,16 @@
 services:
   node:
-    image: "opendigitaleducation/node:18-alpine-pnpm"
+    image: node:26-alpine
+    # Node ≥ 25 n'embarque plus corepack : pnpm (version du packageManager de package.json,
+    # généré par `./build.sh init|initDev`) est installé au démarrage, à la place de l'image
+    # opendigitaleducation/node:*-pnpm. Même recette que rack et entcore-css-lib.
+    entrypoint:
+      [
+        "sh",
+        "-c",
+        'npm i -g --prefix /tmp/pnpm "$$(node -p "require(''./package.json'').packageManager.split(''+'')[0]")" >/dev/null && PATH=/tmp/pnpm/bin:$$PATH exec "$$@"',
+        "--",
+      ]
     user: "node"
     working_dir: /home/node/app
     network_mode: host
