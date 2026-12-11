@@ -1,0 +1,17 @@
+{
+    "timeline.home.url": "{{#host}}/timeline/timeline{{/host}}",
+    "timeline.mail.logo.src": "{{#host}}/assets/themes/universite/img/illustrations/logo.png{{/host}}",
+    "timeline.mail.logo.width":"270",
+    "timeline.mail.logo.height":"54",
+    "timeline.mail.accent.bg":"background-color: #C26A2E;",
+    "timeline.mail.accent.border":"border-color: #C26A2E;",
+    "timeline.mail.title.color":"color: #C26A2E;",
+    "timeline.mail.main.text.color":"color: #000;",
+    "timeline.mail.footer.color": "color: #999;",
+    "timeline.mail.footer.link": "{{#host}}{{/host}}",
+    "timeline.mail.subfooter.link": "{{#host}}/userbook/mon-compte{{/host}}",
+    "timeline.content.mail.border": "border-bottom: 1px solid #1F2A5A;",
+	"timeline.daily.mail.subject.header": "Open ENT - News vom Tage",
+	"timeline.weekly.mail.subject.header": "Open ENT - News der Woche",
+	"assistant.welcome.title": "Willkommen!"
+}

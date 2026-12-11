@@ -1,0 +1,9 @@
+{
+  "auth.title": "Université Open ENT - Accès à votre espace numérique",
+  "password.errors": "Choisissez 12 caractères minimum, avec au moins une minuscule, une majuscule et un chiffre.",
+  "email.signature": "L'équipe numérique de l'Université Open ENT",
+  "otherstudent": "Étudiant",
+  "otherrelative": "Étudiants",
+  "otherperseducnat": "Personnels de l'université",
+  "loginother": "Invités et partenaires"
+}

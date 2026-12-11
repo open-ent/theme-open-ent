@@ -1,0 +1,8 @@
+// Charte graphique « Université Open ENT » (démonstration enseignement supérieur)
+//   Primary : bleu nuit #1F2A5A — bandeau, liens, bouton de connexion
+//   Accent  : cuivre    #C26A2E — titres d'encadrés, survols, pied de page
+//   (les teintes de survol et d'arrière-plan se dérivent du primaire, on ne les fixe pas ici)
+
+$primary: #1f2a5a;
+$accent:  #c26a2e;
+$hover:   $accent;
